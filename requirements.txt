@@ -1,0 +1,3 @@
+# Pygame, community edition. The classic `pygame` package works too —
+# swap this line for `pygame>=2.1` if you prefer it.
+pygame-ce>=2.5,<3
